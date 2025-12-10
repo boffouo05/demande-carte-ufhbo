@@ -1,0 +1,150 @@
+body{
+    background-color: rgb(169, 214, 101);
+    padding: 30PX;
+}
+
+.haut{
+    background-color: green;
+    text-align: center;
+    border-radius: 30PX 30PX 0 0;
+    text-transform: capitalize;
+    justify-content: center;
+    
+    
+}
+.ime{
+    padding: 10%;
+    border-radius: 50px ;
+    
+}
+.ime:hover{
+    transform: scale(2,2);
+    
+}
+h1{
+    color: white;
+    text-shadow: 12PX 10PX 13PX 8PX black ;
+    font-family: sans-serif;
+}
+p{
+    color: white;
+}
+.corp{
+    padding:  200X;
+    background-color: white;
+    display: block;
+}
+.section{
+    background-color: white;
+    padding: 29px;
+    text-align: center;
+    padding: 20px;
+}
+.instruction{
+    background-color: rgb(230, 234, 240);
+    padding: 40px;
+    text-transform:lowercase ;
+    border-radius: 24px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-shadow:   -5PX 0 0 0  green;
+    
+    
+}
+.instruction span{
+    color: green;
+    position: left;
+}
+
+
+footer{
+    background-color: green;
+    padding: 12px;
+    text-align: center;
+    
+    border-radius: 0 0 30PX 30PX;
+    
+}
+.ph{
+    color: black;
+    text-align: center;
+}
+button{
+    background-color: green;
+    border-radius: 5px;
+    border: 1px solid green;
+    color: white;
+    padding: 5px;
+    width: 200px;
+}
+a{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.bsd{
+    display: block;
+    background-color: rgb(175, 221, 224);
+    padding: 25px;
+    justify-content: center;
+    border-radius: 15px;
+}
+.aide{
+    color: black;
+}
+input{
+    width: 190px;
+}
+#soumetre button{
+    background-color: green;
+}
+#soumetre button:hover{
+    transform: scale(1,-1);
+}
+/*la partie important (div)*/
+.important{
+    background-color:rgb(243, 201, 62);
+    padding: 40px;
+    text-transform:lowercase ;
+    border-radius: 24px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-shadow:   -5PX 0 0 0 yellow;
+    color: rgb(59, 59, 54);
+    
+}
+.separe{
+    padding: 15px;
+}
+.erreur{
+background-color: rgb(175, 221, 224);
+    padding: 20px;
+    justify-content: center;
+    border-radius: 15px;
+    box-shadow:   -5PX 0 0 0  blue;
+}
+.erreur strong{
+    color: blue;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+h2{
+    color: green;
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.Formulaire{
+    padding:10PX;
+}
+.btn1{
+    background-color: dimgray;
+    border-radius: 5px;
+}
+.btn2{
+    background-color: rgb(223, 41, 41);
+    border-radius: 5px;
+}
+.btn3{
+    background-color: green;
+    border-radius: 5px;
+}
+.btn1:hover{
+    background-color: rgb(27, 26, 26);
+}
